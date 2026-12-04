@@ -1,5 +1,90 @@
 [
   {
+    "id": "1fca6e2beabca07b",
+    "type": "official-article",
+    "sourceName": "サンライトゾーン",
+    "categoryGroup": "ボウリング",
+    "itemType": "大会結果",
+    "subCategory": "おやっとさぁリーグ",
+    "title": "おやっとさぁリーグ第４節最終戦終了成績の結果を公開しました。",
+    "url": "https://sunlight-zone.com/9760.html",
+    "publishedAt": "2026-12-04",
+    "important": false,
+    "thumbnail": "",
+    "favicon": "assets/site-icons/sunlight-zone.png",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
+    "sourceOrder": 0,
+    "sourceId": "sunlight-zone"
+  },
+  {
+    "id": "965eb6781bf495e8",
+    "type": "official-article",
+    "sourceName": "サンライトゾーン",
+    "categoryGroup": "ボウリング",
+    "itemType": "大会結果",
+    "subCategory": "おやっとさぁリーグ",
+    "title": "おやっとさぁリーグ第４節９回戦終了成績の結果を公開しました。",
+    "url": "https://sunlight-zone.com/9730.html",
+    "publishedAt": "2026-12-04",
+    "important": false,
+    "thumbnail": "https://sunlight-zone.com/wp-content/uploads/2026/11/image0-1-610x813-1.jpeg",
+    "favicon": "assets/site-icons/sunlight-zone.png",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
+    "sourceOrder": 0,
+    "sourceId": "sunlight-zone"
+  },
+  {
+    "id": "c6db43772baf6c49",
+    "type": "official-article",
+    "sourceName": "サンライトゾーン",
+    "categoryGroup": "ボウリング",
+    "itemType": "大会結果",
+    "subCategory": "おやっとさぁリーグ",
+    "title": "おやっとさぁリーグ第４節８回戦終了成績の結果を公開しました。",
+    "url": "https://sunlight-zone.com/9715.html",
+    "publishedAt": "2026-12-04",
+    "important": false,
+    "thumbnail": "",
+    "favicon": "assets/site-icons/sunlight-zone.png",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
+    "sourceOrder": 0,
+    "sourceId": "sunlight-zone"
+  },
+  {
+    "id": "4f188ad46cab50cd",
+    "type": "official-article",
+    "sourceName": "サンライトゾーン",
+    "categoryGroup": "ボウリング",
+    "itemType": "大会結果",
+    "subCategory": "おやっとさぁリーグ",
+    "title": "おやっとさぁリーグ第４節７回戦終了成績の結果を公開しました。",
+    "url": "https://sunlight-zone.com/9696.html",
+    "publishedAt": "2026-12-04",
+    "important": false,
+    "thumbnail": "",
+    "favicon": "assets/site-icons/sunlight-zone.png",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
+    "sourceOrder": 0,
+    "sourceId": "sunlight-zone"
+  },
+  {
+    "id": "e91d81b49b343349",
+    "type": "official-article",
+    "sourceName": "サンライトゾーン",
+    "categoryGroup": "ボウリング",
+    "itemType": "大会結果",
+    "subCategory": "おやっとさぁリーグ",
+    "title": "おやっとさぁリーグ第４節６回戦終了成績の結果を公開しました。",
+    "url": "https://sunlight-zone.com/9681.html",
+    "publishedAt": "2026-12-04",
+    "important": false,
+    "thumbnail": "https://sunlight-zone.com/images/league_01.jpg",
+    "favicon": "assets/site-icons/sunlight-zone.png",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
+    "sourceOrder": 0,
+    "sourceId": "sunlight-zone"
+  },
+  {
     "id": "f2fe84fec1a4f437",
     "type": "official-article",
     "sourceName": "T-MAX BOWL",
@@ -12,7 +97,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -29,7 +114,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "sunlight-zone"
   },
@@ -46,7 +131,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "sunlight-zone"
   },
@@ -56,14 +141,14 @@
     "sourceName": "サンライトゾーン",
     "categoryGroup": "ボウリング",
     "itemType": "イベント情報",
-    "subCategory": "ダブルスリーグ",
+    "subCategory": "おやっとさぁリーグ",
     "title": "１２月４日（金）ボウリング混雑情報",
     "url": "https://sunlight-zone.com/9747.html",
     "publishedAt": "2026-12-01",
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "sunlight-zone"
   },
@@ -114,7 +199,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "cosmoline"
   },
@@ -131,7 +216,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 1,
     "sourceId": "cosmoline"
   },
@@ -165,7 +250,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -182,7 +267,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -238,74 +323,6 @@
     "sourceId": "sunlight-zone"
   },
   {
-    "id": "965eb6781bf495e8",
-    "type": "official-article",
-    "sourceName": "サンライトゾーン",
-    "categoryGroup": "ボウリング",
-    "itemType": "大会結果",
-    "subCategory": "おやっとさぁリーグ",
-    "title": "おやっとさぁリーグ第４節９回戦終了成績の結果を公開しました。",
-    "url": "https://sunlight-zone.com/9730.html",
-    "publishedAt": "2026-11-27",
-    "important": false,
-    "thumbnail": "https://sunlight-zone.com/wp-content/uploads/2026/11/image0-1-610x813-1.jpeg",
-    "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
-    "sourceOrder": 0,
-    "sourceId": "sunlight-zone"
-  },
-  {
-    "id": "c6db43772baf6c49",
-    "type": "official-article",
-    "sourceName": "サンライトゾーン",
-    "categoryGroup": "ボウリング",
-    "itemType": "大会結果",
-    "subCategory": "おやっとさぁリーグ",
-    "title": "おやっとさぁリーグ第４節８回戦終了成績の結果を公開しました。",
-    "url": "https://sunlight-zone.com/9715.html",
-    "publishedAt": "2026-11-27",
-    "important": false,
-    "thumbnail": "",
-    "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
-    "sourceOrder": 0,
-    "sourceId": "sunlight-zone"
-  },
-  {
-    "id": "4f188ad46cab50cd",
-    "type": "official-article",
-    "sourceName": "サンライトゾーン",
-    "categoryGroup": "ボウリング",
-    "itemType": "大会結果",
-    "subCategory": "おやっとさぁリーグ",
-    "title": "おやっとさぁリーグ第４節７回戦終了成績の結果を公開しました。",
-    "url": "https://sunlight-zone.com/9696.html",
-    "publishedAt": "2026-11-27",
-    "important": false,
-    "thumbnail": "",
-    "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
-    "sourceOrder": 0,
-    "sourceId": "sunlight-zone"
-  },
-  {
-    "id": "e91d81b49b343349",
-    "type": "official-article",
-    "sourceName": "サンライトゾーン",
-    "categoryGroup": "ボウリング",
-    "itemType": "大会結果",
-    "subCategory": "おやっとさぁリーグ",
-    "title": "おやっとさぁリーグ第４節６回戦終了成績の結果を公開しました。",
-    "url": "https://sunlight-zone.com/9681.html",
-    "publishedAt": "2026-11-27",
-    "important": false,
-    "thumbnail": "",
-    "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
-    "sourceOrder": 0,
-    "sourceId": "sunlight-zone"
-  },
-  {
     "id": "736a73e0aa177a6e",
     "type": "official-article",
     "sourceName": "サンライトゾーン",
@@ -321,6 +338,23 @@
     "fetchedAt": "2026-12-04T20:01:43+09:00",
     "sourceOrder": 0,
     "sourceId": "sunlight-zone"
+  },
+  {
+    "id": "2f96e6bbe49147a0",
+    "type": "official-article",
+    "sourceName": "サンライトゾーン",
+    "categoryGroup": "ボウリング",
+    "itemType": "大会結果",
+    "subCategory": "チャレンジマッチ",
+    "title": "7/20 坂田イントラチャレンジマッチの結果を公開しました。",
+    "url": "https://sunlight-zone.com/8470.html",
+    "publishedAt": "2026-11-27",
+    "important": false,
+    "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
+    "favicon": "assets/site-icons/sunlight-zone.png",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
+    "sourceId": "sunlight-zone",
+    "sourceOrder": 5
   },
   {
     "id": "cd82c5c8bd21018f",
@@ -352,7 +386,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -369,7 +403,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 1,
     "sourceId": "t-max-bowl"
   },
@@ -386,7 +420,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "sunlight-zone"
   },
@@ -420,7 +454,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -437,7 +471,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -454,7 +488,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/wp-content/uploads/2026/10/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-4-576x815.jpg",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -471,7 +505,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -488,7 +522,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_01.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -612,21 +646,21 @@
     "sourceId": "sunlight-zone"
   },
   {
-    "id": "2f96e6bbe49147a0",
+    "id": "969a1ec7bfee5a9f",
     "type": "official-article",
     "sourceName": "サンライトゾーン",
     "categoryGroup": "ボウリング",
     "itemType": "大会結果",
-    "subCategory": "チャレンジマッチ",
-    "title": "7/20 坂田イントラチャレンジマッチの結果を公開しました。",
-    "url": "https://sunlight-zone.com/8470.html",
+    "subCategory": "シングルスリーグ",
+    "title": "シングルスリーグ第4節最終戦成績の結果を公開しました。",
+    "url": "https://sunlight-zone.com/3407.html",
     "publishedAt": "2026-11-21",
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "sunlight-zone",
-    "sourceOrder": 5
+    "sourceOrder": 6
   },
   {
     "id": "3c3061011846b696",
@@ -658,7 +692,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -692,7 +726,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 15,
     "sourceId": "t-max-bowl"
   },
@@ -709,7 +743,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "sunlight-zone"
   },
@@ -760,7 +794,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -811,7 +845,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -901,21 +935,21 @@
     "sourceId": "sunlight-zone"
   },
   {
-    "id": "969a1ec7bfee5a9f",
+    "id": "58d2418d979fc4e7",
     "type": "official-article",
     "sourceName": "サンライトゾーン",
     "categoryGroup": "ボウリング",
     "itemType": "大会結果",
     "subCategory": "シングルスリーグ",
-    "title": "シングルスリーグ第4節最終戦成績の結果を公開しました。",
-    "url": "https://sunlight-zone.com/3407.html",
+    "title": "シングルスリーグ第4節9回戦成績の結果を公開しました。",
+    "url": "https://sunlight-zone.com/3398.html",
     "publishedAt": "2026-11-13",
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "sunlight-zone",
-    "sourceOrder": 6
+    "sourceOrder": 7
   },
   {
     "id": "7b0c6d329079269d",
@@ -930,7 +964,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -964,7 +998,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 16,
     "sourceId": "t-max-bowl"
   },
@@ -981,7 +1015,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 19,
     "sourceId": "t-max-bowl"
   },
@@ -998,7 +1032,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "sunlight-zone"
   },
@@ -1066,7 +1100,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -1202,7 +1236,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 17,
     "sourceId": "t-max-bowl"
   },
@@ -1224,21 +1258,21 @@
     "sourceId": "sunlight-zone"
   },
   {
-    "id": "58d2418d979fc4e7",
+    "id": "acb1ddabeb07bd0e",
     "type": "official-article",
     "sourceName": "サンライトゾーン",
     "categoryGroup": "ボウリング",
     "itemType": "大会結果",
     "subCategory": "シングルスリーグ",
-    "title": "シングルスリーグ第4節9回戦成績の結果を公開しました。",
-    "url": "https://sunlight-zone.com/3398.html",
+    "title": "シングルスリーグ４節８回戦終了の結果を公開しました。",
+    "url": "https://sunlight-zone.com/3387.html",
     "publishedAt": "2026-11-06",
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "sunlight-zone",
-    "sourceOrder": 7
+    "sourceOrder": 8
   },
   {
     "id": "7c22e19b560cb61d",
@@ -1287,7 +1321,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 18,
     "sourceId": "t-max-bowl"
   },
@@ -1338,7 +1372,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "cosmoline"
   },
@@ -1355,7 +1389,7 @@
     "important": false,
     "thumbnail": "https://www.t-maxbowl.com/images/league_02.gif",
     "favicon": "assets/site-icons/t-max-bowl.ico",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "t-max-bowl"
   },
@@ -1389,7 +1423,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "tsuruhome"
   },
@@ -1406,7 +1440,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "tsuruhome"
   },
@@ -1530,23 +1564,6 @@
     "sourceId": "sunlight-zone"
   },
   {
-    "id": "acb1ddabeb07bd0e",
-    "type": "official-article",
-    "sourceName": "サンライトゾーン",
-    "categoryGroup": "ボウリング",
-    "itemType": "大会結果",
-    "subCategory": "シングルスリーグ",
-    "title": "シングルスリーグ４節８回戦終了の結果を公開しました。",
-    "url": "https://sunlight-zone.com/3387.html",
-    "publishedAt": "2026-10-30",
-    "important": false,
-    "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
-    "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
-    "sourceId": "sunlight-zone",
-    "sourceOrder": 8
-  },
-  {
     "id": "9e3ca3fa6db777bf",
     "type": "official-article",
     "sourceName": "サンライトゾーン",
@@ -1576,7 +1593,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "sunlight-zone",
     "sourceOrder": 12
   },
@@ -1763,7 +1780,7 @@
     "important": false,
     "thumbnail": "https://i0.wp.com/ichimaru-grp.jp/wp-content/uploads/2026/10/%E9%B9%BF%E5%85%90%E5%B3%B6%E5%BF%9C%E6%8F%B4%E5%BE%A9%E8%88%88%E5%89%B2%E3%83%90%E3%83%8A%E3%83%BC.png?fit=1200%2C630&ssl=1",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -1967,7 +1984,7 @@
     "important": false,
     "thumbnail": "https://ichimaru-grp.jp/wp-content/themes/twentysixteen/images/contents/ichimaru-ogp-default.png",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -2052,7 +2069,7 @@
     "important": false,
     "thumbnail": "https://i0.wp.com/ichimaru-grp.jp/wp-content/uploads/2026/10/2026%E5%B8%82%E4%B8%B8%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E6%97%A5%E3%83%90%E3%83%8A%E3%83%BC.png?fit=1170%2C450&ssl=1",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -2171,7 +2188,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ferry-yakusima2"
   },
@@ -2375,7 +2392,7 @@
     "important": false,
     "thumbnail": "https://i0.wp.com/ichimaru-grp.jp/wp-content/uploads/2026/10/2026%E5%B8%82%E4%B8%B8%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E6%97%A5%E3%83%90%E3%83%8A%E3%83%BC.png?fit=1170%2C450&ssl=1",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -2392,7 +2409,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "tsuruhome"
   },
@@ -2749,7 +2766,7 @@
     "important": false,
     "thumbnail": "https://ichimaru-grp.jp/wp-content/themes/twentysixteen/images/contents/ichimaru-ogp-default.png",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -2834,7 +2851,7 @@
     "important": false,
     "thumbnail": "https://ichimaru-grp.jp/wp-content/themes/twentysixteen/images/contents/ichimaru-ogp-default.png",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -2919,7 +2936,7 @@
     "important": false,
     "thumbnail": "https://ichimaru-grp.jp/wp-content/themes/twentysixteen/images/contents/ichimaru-ogp-default.png",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -2936,7 +2953,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "cosmoline"
   },
@@ -2987,7 +3004,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "cosmoline"
   },
@@ -3259,7 +3276,7 @@
     "important": false,
     "thumbnail": "https://ichimaru-grp.jp/wp-content/themes/twentysixteen/images/contents/ichimaru-ogp-default.png",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -3293,7 +3310,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "tsuruhome"
   },
@@ -3565,7 +3582,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ferry-yakusima2"
   },
@@ -3922,7 +3939,7 @@
     "important": false,
     "thumbnail": "https://ichimaru-grp.jp/wp-content/themes/twentysixteen/images/contents/ichimaru-ogp-default.png",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -4007,7 +4024,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 1,
     "sourceId": "tsuruhome"
   },
@@ -4449,7 +4466,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/kyusho-port.svg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "kyusho-port"
   },
@@ -4636,7 +4653,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "cosmoline"
   },
@@ -4721,7 +4738,7 @@
     "important": false,
     "thumbnail": "https://ichimaru-grp.jp/wp-content/themes/twentysixteen/images/contents/ichimaru-ogp-default.png",
     "favicon": "assets/site-icons/ichimaru-grp.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "ichimaru-grp"
   },
@@ -4789,7 +4806,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "cosmoline"
   },
@@ -4823,7 +4840,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "cosmoline"
   },
@@ -4874,7 +4891,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 0,
     "sourceId": "sunlight-zone"
   },
@@ -4925,7 +4942,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "sunlight-zone",
     "sourceOrder": 13
   },
@@ -5027,7 +5044,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 2,
     "sourceId": "tsuruhome"
   },
@@ -5265,7 +5282,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "cosmoline",
     "sourceOrder": 0
   },
@@ -5350,7 +5367,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/cosmoline.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "cosmoline",
     "sourceOrder": 1
   },
@@ -5384,7 +5401,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 3,
     "sourceId": "tsuruhome"
   },
@@ -5401,7 +5418,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/kyusho-port.svg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "kyusho-port",
     "sourceOrder": 0
   },
@@ -5418,7 +5435,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/kyusho-port.svg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "kyusho-port",
     "sourceOrder": 1
   },
@@ -5486,7 +5503,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "sunlight-zone",
     "sourceOrder": 9
   },
@@ -5520,7 +5537,7 @@
     "important": true,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "ferry-yakusima2",
     "sourceOrder": 1
   },
@@ -5537,7 +5554,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsuruhome",
     "sourceOrder": 0
   },
@@ -5588,7 +5605,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 0
   },
@@ -5741,7 +5758,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "ferry-yakusima2",
     "sourceOrder": 2
   },
@@ -5860,7 +5877,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "ferry-yakusima2",
     "sourceOrder": 3
   },
@@ -5877,7 +5894,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 1
   },
@@ -5894,7 +5911,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "ferry-yakusima2",
     "sourceOrder": 4
   },
@@ -5911,7 +5928,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "sunlight-zone",
     "sourceOrder": 10
   },
@@ -5928,7 +5945,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "ferry-yakusima2",
     "sourceOrder": 5
   },
@@ -5945,7 +5962,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "ferry-yakusima2",
     "sourceOrder": 6
   },
@@ -5962,7 +5979,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 2
   },
@@ -5979,7 +5996,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 3
   },
@@ -5996,7 +6013,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/ferry-yakusima2.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceOrder": 7,
     "sourceId": "ferry-yakusima2"
   },
@@ -6013,7 +6030,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 4
   },
@@ -6030,7 +6047,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 5
   },
@@ -6047,7 +6064,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 6
   },
@@ -6064,7 +6081,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsuruhome",
     "sourceOrder": 1
   },
@@ -6081,7 +6098,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsuruhome.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsuruhome",
     "sourceOrder": 2
   },
@@ -6132,7 +6149,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 7
   },
@@ -6166,7 +6183,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 8
   },
@@ -6183,7 +6200,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 9
   },
@@ -6200,7 +6217,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 10
   },
@@ -6217,7 +6234,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 11
   },
@@ -6234,7 +6251,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 12
   },
@@ -6251,7 +6268,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 13
   },
@@ -6268,7 +6285,7 @@
     "important": false,
     "thumbnail": "https://sunlight-zone.com/images/league_02.gif",
     "favicon": "assets/site-icons/sunlight-zone.png",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "sunlight-zone",
     "sourceOrder": 11
   },
@@ -6285,7 +6302,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 14
   },
@@ -6302,7 +6319,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 15
   },
@@ -6319,7 +6336,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 16
   },
@@ -6336,7 +6353,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 17
   },
@@ -6353,7 +6370,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 18
   },
@@ -6370,7 +6387,7 @@
     "important": false,
     "thumbnail": "",
     "favicon": "assets/site-icons/tsurutaxi.jpg",
-    "fetchedAt": "2026-12-04T20:01:43+09:00",
+    "fetchedAt": "2026-12-04T23:15:53+09:00",
     "sourceId": "tsurutaxi",
     "sourceOrder": 19
   }
