@@ -5,12 +5,12 @@
     "statusLabel": "通常運航",
     "targetDate": "2026-12-29",
     "url": "https://cosmoline.jp/ship-information",
-    "checkedAt": "2026-12-29T16:46:07+09:00",
+    "checkedAt": "2026-12-29T19:37:50+09:00",
     "sourceId": "cosmoline-operation",
     "statusSource": "https://cosmoline.jp/ship-information",
     "statusSourceRole": "official",
     "statusMethod": "operation-block",
-    "statusEvidence": "運航情報 当日の運航状況は朝7時に発表いたします。 1週間先の予定は下記になります。 運航予定ですので変更があった場合は随時更新していきますのでご乗船予定のお客様はご確認の上お越しください。 12/29 通常運航予定 12/30 通常運航予定 12/31 通常運航予定 1/1 運休 1/2 通常運航予定 1/3 通常運航予定 1/4 通常運航予定",
+    "statusEvidence": "運航情報 当日の運航状況は朝7時に発表いたします。 1週間先の予定は下記になります。 運航予定ですので変更があった場合は随時更新していきますのでご乗船予定のお客様はご確認の上お越しください。 12/29 通常運航予定 12/30 通常運航予定 12/31 条件付運航または欠航の可能性有 1/1 運休 1/2 通常運航予定 1/3 通常運航予定 1/4 通常運",
     "statusAgreement": "official-only",
     "activeSource": "official",
     "statusReason": "primary-ok",
@@ -21,7 +21,7 @@
         "statusSource": "https://cosmoline.jp/ship-information",
         "statusSourceRole": "official",
         "statusMethod": "operation-block",
-        "statusEvidence": "運航情報 当日の運航状況は朝7時に発表いたします。 1週間先の予定は下記になります。 運航予定ですので変更があった場合は随時更新していきますのでご乗船予定のお客様はご確認の上お越しください。 12/29 通常運航予定 12/30 通常運航予定 12/31 通常運航予定 1/1 運休 1/2 通常運航予定 1/3 通常運航予定 1/4 通常運航予定"
+        "statusEvidence": "運航情報 当日の運航状況は朝7時に発表いたします。 1週間先の予定は下記になります。 運航予定ですので変更があった場合は随時更新していきますのでご乗船予定のお客様はご確認の上お越しください。 12/29 通常運航予定 12/30 通常運航予定 12/31 条件付運航または欠航の可能性有 1/1 運休 1/2 通常運航予定 1/3 通常運航予定 1/4 通常運"
       },
       {
         "statusLabel": "通常運航",
@@ -37,7 +37,7 @@
         "statusSource": "https://cosmoline.jp/ship-information",
         "statusSourceRole": "official",
         "statusMethod": "dated-status-line",
-        "statusEvidence": "12/29 通常運航予定 12/30 通常運航予定 12/31 通常運航予定 1/1 運休 1/2 通常運航"
+        "statusEvidence": "12/29 通常運航予定 12/30 通常運航予定 12/31 条件付運航または欠航の可能性有 1/1 運休"
       },
       {
         "statusLabel": "通常運航",
@@ -71,7 +71,7 @@
     "statusLabel": "通常運航",
     "targetDate": "2026-12-29",
     "url": "http://www.norimono-info.com/frame_set.php?disp=area&pref=kago",
-    "checkedAt": "2026-12-29T16:46:07+09:00",
+    "checkedAt": "2026-12-29T19:37:50+09:00",
     "sourceId": "ferry-yakusima2-operation",
     "statusSource": "https://ferryyakusima2.com/",
     "statusSourceRole": "official",
